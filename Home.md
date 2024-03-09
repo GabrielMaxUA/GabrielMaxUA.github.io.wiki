@@ -14,7 +14,7 @@
 - Please see [yourself](https://github.com/GabrielMaxUA) for more understanding on above knowledges by choosing a repo of your interest
 
 ## Usage
-- Feel free to explore the functionality of the [website](https://gabrielmaxua.github.io/maximus.github.io/) yourself and find something useful for your own new projects
+- Feel free to explore the functionality of the [website](https://gabrielmaxua.github.io/GabrielMaxUA.github.io/) yourself and find something useful for your own new projects
 
 ## Contribution
 
