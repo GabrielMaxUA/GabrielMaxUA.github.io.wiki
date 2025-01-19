@@ -2,13 +2,65 @@
 
 ## Brief information on my knowledge and skills
 
-- [JavaScript] - to make the website more functional and responsive!
-- [HTML] - to make the lines of code to become more meaningfull!
-- [CSS] - to make those HMTL lines of code more pleasant to look at!
-- [Adobe XD] - to make your ideas visualized!
-- [Adobe Photoshop] - to make those visualised ideas perfectly displayed!
-- [Linux] - to automate the process for more smooth workflow!
-- [GitHub] - to make your ideas accessable to everyone to be inspired by!
+# **The Ultimate Toolbox for Modern Development**
+
+### **Programming Languages**  
+- **[Java]** - The original "Hello, World!" champion and enterprise's best friend.  
+- **[Kotlin]** - The stylish Android native that's here to outshine its older sibling.  
+- **[JavaScript]** - Making websites functional, interactive, and sometimes frustrating!  
+- **[TypeScript]** - JavaScript, but with more accountability.  
+- **[PHP]** - The OG of dynamic websites, quirks and all.  
+- **[Swift]** - Apple’s way of saying “Let’s keep it snappy and modern.”  
+
+---
+
+### **Frameworks & Libraries**  
+- **[Angular]** - Bringing order to front-end chaos with a strict component system.  
+- **[React]** - Mastering states, props, and re-renders for your app's well-being.  
+- **[Bootstrap]** - Making CSS less intimidating and responsive design easier.  
+
+---
+
+### **Web Technologies**  
+- **[HTML]** - The skeletal system of every great website.  
+- **[CSS]** - Turning plain bones into a stunning masterpiece.  
+- **[Markdown]** - The minimalist's dream for text formatting and documentation.  
+
+---
+
+### **Design & Visualization**  
+- **[Adobe XD]** - Visualizing the grand ideas before they’re real.  
+- **[Adobe Photoshop]** - Making those grand ideas look picture-perfect.  
+
+---
+
+### **Development Tools**  
+- **[Android Studio]** - Turning Android dreams into APKs.  
+- **[IntelliJ IDEA]** - The powerhouse IDE for the coding elite.  
+- **[VS Code]** - The Swiss Army knife of editors that everyone loves.  
+- **[Xcode]** - Your partner for all things iOS and macOS.  
+- **[FileZilla]** - The reliable digital courier for your files.  
+- **[Homebrew]** - Hydrating your macOS packages with every command.  
+- **[GitHub]** - Where code and collaboration come to inspire the world.  
+
+---
+
+### **Operating Systems & Automation**  
+- **[Linux]** - Automating tasks and powering workflows with open-source excellence.  
+
+---
+
+### **Databases**  
+- **[MySQL]** - Safeguarding your data like a digital vault.  
+
+---
+
+**Honorable Mention:**  
+- **[Android]** - Because one green robot rules the smartphone world!  
+
+---
+
+Now you're armed with the ultimate list of tools, frameworks, and technologies to conquer your next project. 🚀
 
 ## Installation
 - Please see [yourself](https://github.com/GabrielMaxUA) for more understanding on above knowledges by choosing a repo of your interest
